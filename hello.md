@@ -1,1 +1,1 @@
-edit thru web ui
+edit thru git
